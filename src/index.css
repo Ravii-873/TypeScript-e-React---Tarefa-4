@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300..700&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+:root {
+  --font-bebas: 'Bebas Neue', 'Impact', 'Arial Narrow', 'Trebuchet MS', sans-serif;
+  --font-bona-nova: 'Bona Nova SC', 'Georgia', 'Garamond', 'Palatino Linotype', serif;
+  --font-quicksand: 'Quicksand', 'Century Gothic', 'Trebuchet MS', 'Arial Rounded MT Bold', sans-serif;
+  --font-roboto-flex: 'Roboto Flex', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+
+  --red-50: #fff5f5;
+  --red-100: #ffe5e5;
+  --red-200: #fbb6b6;
+  --red-300: #f88787;
+  --red-400: #f35858;
+  --red-500: #e63936;
+  --red-600: #c62828;
+  --red-700: #9b1c1c;
+  --red-800: #771515;
+  --red-900: #4c0d0d;
+
+  --white-100: #fefefe;
+  --white-200: #fcfcfc;
+  --white-300: #f3f4f6;
+  --white-400: #e5e7eb;
+  --white-500: #d1d5db;
+  --white-600: #9ca3af;
+  --white-700: #6b7280;
+  --white-800: #374151;
+  --white-900: #111827;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: var(--font-quicksand);
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100vw;
+  height: 100vh;
+
+  background-color: var(--white-200);
+}
